@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "739246810623",
+    "project_id": "exhibitionboothmanagemen-53cb6",
+    "storage_bucket": "exhibitionboothmanagemen-53cb6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739246810623:android:c3ba9fb117674bfc3db3ca",
+        "android_client_info": {
+          "package_name": "com.example.exhibition_booth_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDnP1mvOVaRQiEJO_G_5Z95MWzt-8X5Xo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739246810623:android:4cdfd758b23a5fa43db3ca",
+        "android_client_info": {
+          "package_name": "com.example.projectmob"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDnP1mvOVaRQiEJO_G_5Z95MWzt-8X5Xo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
